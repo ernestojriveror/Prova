@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Condicional</title>
+  </head>
+  <body>
+    <input id="tarefa" type="number" placeholder="Nro da Tarefas" />
+    <button onclick="processar()">Clique Aqui</button>
+    <div id="bonus">O valor do bonus</div>
+
+    <script>
+      function processar() {
+        const tarefa = parseFloat(document.getElementById("tarefa").value);
+
+        if (tarefa > 10) {
+          let valorBonus = (1200 * 30) / 100;
+          document.getElementById("bonus").innerHTML = "Bonus: " + valorBonus;
+        } else if (tarefa > 5) {
+          document.getElementById("bonus").innerHTML = "Bonus: R$100";
+        } else {
+          document.getElementById("bonus").innerHTML = "Não tem bonus";
+        }
+      }
+    </script>
+  </body>
+</html>

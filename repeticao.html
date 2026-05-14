@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Repeticao</title>
+  </head>
+  <body>
+    <body>
+    <input id="user" type="text" placeholder="Usuario" />
+    <input id="pass" type="password" placeholder="Senha" />
+    <button onclick="processar()">Clique Aqui</button>
+    <div id="msg">Menssagem</div>
+
+    <script>
+      function processar() {
+        const user = (document.getElementById("user").value);
+        const pass = (document.getElementById("pass").value);
+        
+        
+        const userCorrecto = "Ernesto"
+        const passCorrecto = "1234"
+
+        if ((user === userCorrecto) && (pass === passCorrecto)) {          
+          document.getElementById("msg").innerHTML = "Dados Validos";
+          return;
+        }  else {
+          for (let i = 0; i <= 4; i++) {
+            if (i == 1) {
+              document.getElementById("msg").innerHTML = "Dados Invalidos fican 2 intentos";
+              
+            }if (i == 2) {
+              document.getElementById("msg").innerHTML = "Dados Invalidos fican 1 intentos";
+              
+            }if (i == 3) {
+              document.getElementById("msg").innerHTML = "Dados Invalidos Usuario bloqueado";
+              return;
+              
+
+              }
+        }
+          
+          
+            }       
+                                   
+          }
+    </script>
+  </body>
+</html>
